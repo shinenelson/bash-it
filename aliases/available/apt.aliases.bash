@@ -13,8 +13,8 @@ function _set_pkg_aliases() {
 		alias aptshow='apt-cache show'
 		alias aptinst='sudo apt-get install -V'
 		alias aptupd='sudo apt-get update'
-		alias aptupg='sudo apt-get dist-upgrade -V && sudo apt-get autoremove'
-		alias aptupgd='sudo apt-get update && sudo apt-get dist-upgrade -V && sudo apt-get autoremove'
+		alias aptupg='sudo apt-get dist-upgrade -V --autoremove'
+		alias aptupgd='sudo apt-get update && sudo apt-get dist-upgrade -V --autoremove'
 		alias aptrm='sudo apt-get remove'
 		alias aptpurge='sudo apt-get remove --purge'
 
